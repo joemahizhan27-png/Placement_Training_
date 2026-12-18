@@ -1,2 +1,40 @@
 https://dreamieultra.dreamdart.io/tests
 https://github.com/joemahizhan27-png/Placement_Training_.git
+search 
+it is the process of findin a particular element ir  value from a collection of data 
+there are two inportant searching techniques
+linear search - it is a searching technique in which each element is checked one by one until the the required element is found or the arry end.
+binary search - It is a searching technique that repeateadly divides a sorted array into 2 halves. to find the required element.
+
+Time Complexity
+It is the amount of time and algorithm takes to execute as the input size increases.
+why do we need TIME complexity:
+suppose two developers write different programs to solve the same problem 
+PROGRAM A performs 10 operations 
+PROGRAM B performs 100 operations
+When the input soze increases we need to understand which algorithm is more efficient. Time Complexity helps us compare the efficiency of different algorithms
+
+Types of Time Complexity
+
+O(1)- constant time - An algorithm takes constant time when the number of operations does not depends on the input size.
+eg: int arr[]={4,5,6,7,8,9};
+prinff("%d,arr[5]);
+O(log n)-logarithmic time - An algorithm takes O(log n) time when the input size is reduced by a constant factor in each iteration.
+eg: binaray search
+O(n)- linear time - An algorithm takes linear time when the number of operations increases proportionally to the input size.  
+eg:loops
+O(n log n)-lineararithmic time
+O(n^2)-Quadratic time - Am algorithm takes quadratic time when the number of operations increases proportionally to the square of the input size.
+eg: nested for loop.
+O(2^n)-exponential time
+O(n!)- factorial Time
+
+Sorting
+Bubble Sort- It is a simple sorting algorithm that repeateadly compares two adjacent elements and swap them if htey are in wrong orde. This processs is continous until is sorted
+
+Day 09
+
+A Strucutre in C is a user defined datatype that allows is to group different datatypes of data under a single name.
+
+why use getchar()
+we use getchar() cause when we get input from the user. when getting input we press enter the enter might get stored in the alloted space so we put getchar().
