@@ -38,3 +38,35 @@ A Strucutre in C is a user defined datatype that allows is to group different da
 
 why use getchar()
 we use getchar() cause when we get input from the user. when getting input we press enter the enter might get stored in the alloted space so we put getchar().
+
+Day 12
+Union
+
+A Union is a user defined datatype in C that allows multiple members of different datatypes to share the same memory location.
+
+Type Casting is the process of converting one datatype into another datatype.
+Types of Type Casting:
+Implicit Typecasting - Automatic
+Explicit TypeCasting - Manual
+
+1672
+557
+
+Lexicographical order means arranging or comparing strings based on dictionary order.
+
+Day 13
+
+File Handling is the process of storing,reading,writing and updating data in a file using C program.
+fopen() - To open or create a file.
+fclose() - To close an opened file.
+fprintf() - To write formatted data into a file.
+fscanf() - To read formatted data into a file.
+fputc() - To write a single character into a file.
+fgetc() - To read a single character from a file.
+fputs() - To write a string into a file.
+fgets() - To read a line or part of a line from a file.
+fwrite() - To write a block of data into a file.
+fread() - To read a block of data from a file.
+remove() - To detele a file.
+rename() - To rename a file.
+EOF - End OF File.
