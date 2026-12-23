@@ -70,3 +70,19 @@ fread() - To read a block of data from a file.
 remove() - To detele a file.
 rename() - To rename a file.
 EOF - End OF File.
+
+If im accessing a variable using % operator - use fprintf().
+If i just want to print a line - use puts().
+
+DMA
+It is usedto store in heap memory
+it has 4 functions
+malloc()
+calloc()
+realloc()
+free()
+
+when array created using malloc() the array would have random values. use * to define number of boxes.
+when array created using calloc() the array would havee 0. use , to define number of boxes.
+
+free() is not mandatory is program.
